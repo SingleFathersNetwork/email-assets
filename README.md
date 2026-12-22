@@ -14,3 +14,7 @@ https://singlefathersnetwork.github.io/email-assets/signature/v1/
 ## Cost
 
 This is a public repository, so the Pages build uses no paid GitHub Actions minutes. The `.nojekyll` file skips the Jekyll build.
+
+## Team setup pages
+
+Each SFN team member has a copy and paste setup page under `signature/team/` (James, Darren, Dr. Catherine, Adam, Kisasi, Kylie). The pages are marked noindex. Headshots live in `signature/v1/` beside the icons and follow the same rule: never change a published file, add a new version instead.
